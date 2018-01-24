@@ -1,4 +1,4 @@
-> WORK IN PROGRESS
+> VERDICT: We should probably go with CodeMirror
 
 **Goal:** Find a suitable text editor to embed into the Dash widget creation interface so widget authors can write code easily.
 
