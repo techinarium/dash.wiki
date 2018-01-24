@@ -7,10 +7,10 @@
 ## [Ace](https://ace.c9.io/)
 
 **Pros**
-- 
+- pro
 
 **Cons**
-- 
+- con
 
 ## [CodeMirror](https://codemirror.net/)
 
