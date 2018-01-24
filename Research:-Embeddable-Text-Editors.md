@@ -25,6 +25,7 @@
 
 **Pros**
 - Basically Visual Studio Code in your browser.
+- We can add widget-specific intellisense using their API.
 
 **Cons**
 
